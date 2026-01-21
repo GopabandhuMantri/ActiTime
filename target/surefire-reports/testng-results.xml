@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-20T12:41:20 IST" name="Suite" finished-at="2026-01-20T12:41:45 IST" duration-ms="24451">
+    <groups>
+    </groups>
+    <test started-at="2026-01-20T12:41:20 IST" name="TestChrome" finished-at="2026-01-20T12:41:30 IST" duration-ms="9140">
+      <class name="testcases.TC_Login">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.TC_Login@36902638]" started-at="2026-01-20T12:41:20 IST" name="setup" finished-at="2026-01-20T12:41:27 IST" duration-ms="6327" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CHROME]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:testcases.TC_Login@36902638]" started-at="2026-01-20T12:41:27 IST" name="login" finished-at="2026-01-20T12:41:29 IST" duration-ms="2559" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC_Login@36902638]" started-at="2026-01-20T12:41:29 IST" name="teardown" finished-at="2026-01-20T12:41:30 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC_Login -->
+    </test> <!-- TestChrome -->
+    <test started-at="2026-01-20T12:41:30 IST" name="TestEdge" finished-at="2026-01-20T12:41:36 IST" duration-ms="6481">
+      <class name="testcases.TC_Login">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.TC_Login@4135c3b]" started-at="2026-01-20T12:41:30 IST" name="setup" finished-at="2026-01-20T12:41:35 IST" duration-ms="5580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:testcases.TC_Login@4135c3b]" started-at="2026-01-20T12:41:35 IST" name="login" finished-at="2026-01-20T12:41:36 IST" duration-ms="679" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC_Login@4135c3b]" started-at="2026-01-20T12:41:36 IST" name="teardown" finished-at="2026-01-20T12:41:36 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC_Login -->
+    </test> <!-- TestEdge -->
+    <test started-at="2026-01-20T12:41:36 IST" name="TestFirefox" finished-at="2026-01-20T12:41:45 IST" duration-ms="8787">
+      <class name="testcases.TC_Login">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.TC_Login@31304f14]" started-at="2026-01-20T12:41:36 IST" name="setup" finished-at="2026-01-20T12:41:43 IST" duration-ms="7246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:testcases.TC_Login@31304f14]" started-at="2026-01-20T12:41:43 IST" name="login" finished-at="2026-01-20T12:41:44 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC_Login@31304f14]" started-at="2026-01-20T12:41:44 IST" name="teardown" finished-at="2026-01-20T12:41:45 IST" duration-ms="1149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC_Login -->
+    </test> <!-- TestFirefox -->
+  </suite> <!-- Suite -->
+</testng-results>
